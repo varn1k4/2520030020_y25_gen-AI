@@ -1,0 +1,13 @@
+Flask
+flask-cors
+streamlit
+requests
+python-dotenv
+pypdf
+numpy
+faiss-cpu
+sentence-transformers
+langchain
+langchain-core
+langchain-text-splitters
+langchain-google-genai

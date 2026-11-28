@@ -1,0 +1,13 @@
+Renewable Energy - Sample Knowledge Document
+
+Renewable energy comes from natural sources that are replenished over time. Common examples include solar, wind, hydropower, geothermal energy, and biomass.
+
+Solar photovoltaic panels convert sunlight directly into electricity. Their output depends on factors such as sunlight intensity, panel orientation, shading, and system efficiency.
+
+Wind turbines convert the kinetic energy of moving air into electrical energy. Wind power output depends on wind speed, turbine design, and local conditions.
+
+Hydropower generates electricity by using moving or falling water to drive turbines. Environmental impacts can include changes to river ecosystems and effects on fish migration.
+
+Energy storage technologies, including batteries, can help balance electricity supply and demand when solar or wind generation varies. Storage systems have costs and environmental impacts that should be considered.
+
+This sample document is for testing the document upload and retrieval pipeline. It is not intended as professional engineering advice.

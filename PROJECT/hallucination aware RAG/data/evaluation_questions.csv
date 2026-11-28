@@ -1,0 +1,6 @@
+question,expected_evidence_topic,expected_source
+"What are three examples of renewable energy?","solar, wind, hydropower","renewable_energy_basics.pdf"
+"How do solar photovoltaic panels generate electricity?","convert sunlight directly into electricity","renewable_energy_basics.pdf"
+"What factors affect solar panel output?","sunlight intensity, orientation, shading, system efficiency","renewable_energy_basics.pdf"
+"How do wind turbines generate electricity?","kinetic energy of moving air","renewable_energy_basics.pdf"
+"Does the sample document state the exact cost of a solar panel?","No exact cost is provided","renewable_energy_basics.pdf"
